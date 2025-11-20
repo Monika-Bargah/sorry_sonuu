@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* Background */
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    color: #fff;
+    background-color: #0b071d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #ffb7c5;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-family: 'Dancing Script', cursive;
+    color: #fff;
+}
+
+/* Button Styling */
+.action-button {
+    background: linear-gradient(135deg, #a020f0, #ff007f);
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.2em;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(160, 32, 240, 0.5);
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.action-button:hover {
+    box-shadow: 0 6px 20px rgba(255, 0, 127, 0.7);
+    transform: translateY(-2px);
+}
+
+/* Image Styling */
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    width: 150px;
+}
+.image-full img {
+    width: 90%;
+    max-width: 300px;
+}
+
+/* Animation for Final Page */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+.final-text {
+    animation: pulse 1.5s infinite;
+    font-size: 1.8em;
+    color: #ff456e;
+}
